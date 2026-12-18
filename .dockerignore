@@ -1,0 +1,6 @@
+# keep host build output and git history out of the image, the image builds its own binaries
+.git
+build/
+/client
+/scheduler
+/worker

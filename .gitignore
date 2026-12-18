@@ -1,0 +1,6 @@
+/build
+# build output from the makefiles
+build/
+/client
+/scheduler
+/worker
